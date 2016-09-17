@@ -32,16 +32,16 @@ Potential Improvements:
 # Developer 2
 
 What works well
-•	API docs with example are generated pretty well for public API calls.
+- API docs with example are generated pretty well for public API calls.
 
 What didn’t work well
-•	Overview section on the home page of API doc is not auto-generated. We need to copy-paste the old content after every deployment. Same goes with the ‘Description’ section for each API call.
-•	There is no option to delete the whole database
+- Overview section on the home page of API doc is not auto-generated. We need to copy-paste the old content after every deployment. Same goes with the ‘Description’ section for each API call.
+- There is no option to delete the whole database
 
 Improvement Suggestion
-•	It’s helpful for deployment if the content in the ‘overview’ section on the home page can be auto-generated through SpyREST code.
-•	Is it possible to manually order the resources on the API doc site? Right now, the ordering is ensured in the SpyREST code.
-•	Just like ‘Delete this Example’, if we have an option to delete all the examples using a single button click, then it would be easier for development.
+- It’s helpful for deployment if the content in the ‘overview’ section on the home page can be auto-generated through SpyREST code.
+- Is it possible to manually order the resources on the API doc site? Right now, the ordering is ensured in the SpyREST code.
+- Just like ‘Delete this Example’, if we have an option to delete all the examples using a single button click, then it would be easier for development.
 
 
 
