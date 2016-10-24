@@ -73,3 +73,25 @@ I can mention specific things I'd improve about the UI of it
 For example we should show the current version by default and have a dropdown for switching instead of having it as part of the "path" of getting to the docs you want
 
 As far as the nuts and bolts of how it works, I think it's really good
+
+# Developer 5
+
+I didn't really use the whole thing, I just stole an existing database and ran it through sed to change the hostnames.
+
+What worked well:
+  * Rails app deployment was easy
+  * the proxy seemed to work and pick out the requests and detect types/fields correctly
+
+
+What didn't work well:
+  * The tests are somewhat fragile and didn't entirely work for me and eventually I just ended up using a pre-existing database.  Perhaps if they were included alongside the code-base so one knows they match the API server being generated, it could ease some pain.
+  
+  * Storing the tables as markdown in the database as a markdown format complicated adding print view
+    * Had to resort to this hack: https://code.engine.sourcefire.com/stell/api_through_ui/blob/7cb3272c4c106c59da8520674aa4662303191c3...
+
+
+What needs to improve:
+  * Storing the tabular data in a normalised format in the database and moving the display logic into the rails app
+  * It would be cool if you could dynamically re-write the hostname within the rails app, so you could hit an internal server but show docs for a public one.
+  
+  Nothing else besides the operational point above (including the test with the software being documented so you know they match).
