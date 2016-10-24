@@ -43,6 +43,17 @@ Improvement Suggestion
 - Is it possible to manually order the resources on the API doc site? Right now, the ordering is ensured in the SpyREST code.
 - Just like ‘Delete this Example’, if we have an option to delete all the examples using a single button click, then it would be easier for development.
 
+# Developer 3
+
+What worked well:
+Using a set of functional tests to both ensure correctness of the API, as well as a source of documentation is an excellent strategy.  (I originally said "TOTALLY RULED", but figured you wanted something that sounded more professional.)
+Being able to edit the documentation in place, similar to a wiki works really well, effectively allowing an organization to crowd-source the job.
+Being able to spy-rest any API, even a different endpoint is quite powerful.  I think we should consider using this to document some of the external API's we consume, and maybe document our internal private APIs
+
+
+What Didn't work well:
+I find the number of interlocking pieces to be a bit of a challenge sometimes.  It can be a little difficult sometimes to keep in mind which piece does what and how.  I think perhaps more visual names of the individual pieces might help?
+While being able to edit the documentation right on the SpyREST web app was convenient, it did present some challenges when upgrading an API, I seem to recall needing to copy and paste from different web forms.  having the ability to somehow include canonical documentation from a source (text file? something else) would make a great feature.
 
 
 
