@@ -104,3 +104,10 @@ SpyREST allows us to provide the best possible documentation experience for our 
 
 "The API documentation provided for the Cisco AMP API is easy to follow and gives me the essentials of what I need to write code to get to the backend of the of AMP.  I especially like the examples that show me what I can search for and the details of the Response Fields to let me know what to expect in return.  The only criticism I have is making sure that all of the returnable data that is available in the Response Fields, because I have found some instances where this data was missing, but this quickly fixed by the developers."
 
+# QA 2
+Spy rest was a useful tool for us, for the following reasons:
+as  the end points were documented using unit tests
+ developers would write the documentation for a simiar audience
+Documentation is less likely to get out of date
+For the styling of the output, it was reasonably easy to style to match existing site
+
