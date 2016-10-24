@@ -95,3 +95,7 @@ What needs to improve:
   * It would be cool if you could dynamically re-write the hostname within the rails app, so you could hit an internal server but show docs for a public one.
   
   Nothing else besides the operational point above (including the test with the software being documented so you know they match).
+
+# PM 1
+
+SpyREST allows us to provide the best possible documentation experience for our users. One of the great values of a self-documented API is that it’s always current and up to date. This simple, but valuable fact is not lost on our customers who feel like companies often forsake documentation and leave it as an afterthought. The embedded examples are great for allowing users to try API calls quickly and easily to get a feel for how the API works. From my experience, the documentation using SpyREST has been sufficient to help advanced users to use the feature.
