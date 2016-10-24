@@ -99,3 +99,8 @@ What needs to improve:
 # PM 1
 
 SpyREST allows us to provide the best possible documentation experience for our users. One of the great values of a self-documented API is that it’s always current and up to date. This simple, but valuable fact is not lost on our customers who feel like companies often forsake documentation and leave it as an afterthought. The embedded examples are great for allowing users to try API calls quickly and easily to get a feel for how the API works. From my experience, the documentation using SpyREST has been sufficient to help advanced users to use the feature.
+
+# SE 1
+
+"The API documentation provided for the Cisco AMP API is easy to follow and gives me the essentials of what I need to write code to get to the backend of the of AMP.  I especially like the examples that show me what I can search for and the details of the Response Fields to let me know what to expect in return.  The only criticism I have is making sure that all of the returnable data that is available in the Response Fields, because I have found some instances where this data was missing, but this quickly fixed by the developers."
+
