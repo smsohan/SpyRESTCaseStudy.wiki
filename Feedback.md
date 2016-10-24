@@ -59,10 +59,17 @@ While being able to edit the documentation right on the SpyREST web app was conv
 # Developer 3
 
 From a dev point of view, it would be nice if a single project included both the specs and the templates for explanations we want to include around those specs
+
 Specs are great for examples and showing lists of available endpoints and parameters, but there also needs to be some explanation of how to use the API in general
+
 Overall I think this is the key:
+
 If we make it easy to create good docs, you will end up with good docs
+
 If it's a hassle, it will not get done, as it will never be a priority over other work
+
 I can mention specific things I'd improve about the UI of it
+
 For example we should show the current version by default and have a dropdown for switching instead of having it as part of the "path" of getting to the docs you want
+
 As far as the nuts and bolts of how it works, I think it's really good
